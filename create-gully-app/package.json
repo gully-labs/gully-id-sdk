@@ -1,0 +1,15 @@
+{
+  "name": "create-gully-app",
+  "version": "0.2.0",
+  "description": "Start a Gully Wallet app (Next.js or Vite) with passkey sign-in, a send and a batched approve + swap on Gully Chain Testnet.",
+  "license": "MIT",
+  "author": "Gully Labs",
+  "type": "module",
+  "bin": { "create-gully-app": "./index.mjs" },
+  "files": ["index.mjs", "templates", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "keywords": ["gully", "gully wallet", "starter", "create", "nextjs", "vite", "passkey"],
+  "homepage": "https://gullyid.xyz/developers/wallet-sdk",
+  "publishConfig": { "access": "public", "provenance": false },
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}

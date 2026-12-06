@@ -1,0 +1,47 @@
+{
+  "name": "@gullylabs/wallet",
+  "version": "0.2.0",
+  "description": "Gully Wallet for web apps: a typed EIP-1193 provider with EIP-6963 discovery, passkey smart-account approvals, React components and a wagmi connector.",
+  "license": "MIT",
+  "author": "Gully Labs",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }, "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" } },
+    "./chains": { "import": { "types": "./dist/chains.d.ts", "default": "./dist/chains.js" }, "require": { "types": "./dist/chains.d.cts", "default": "./dist/chains.cjs" } },
+    "./react": { "import": { "types": "./dist/react.d.ts", "default": "./dist/react.js" }, "require": { "types": "./dist/react.d.cts", "default": "./dist/react.cjs" } },
+    "./wagmi": { "import": { "types": "./dist/wagmi.d.ts", "default": "./dist/wagmi.js" }, "require": { "types": "./dist/wagmi.d.cts", "default": "./dist/wagmi.cjs" } },
+    "./rainbowkit": { "import": { "types": "./dist/rainbowkit.d.ts", "default": "./dist/rainbowkit.js" }, "require": { "types": "./dist/rainbowkit.d.cts", "default": "./dist/rainbowkit.cjs" } },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md", "CHANGELOG.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": { "node": ">=20" },
+  "keywords": ["gully", "gully wallet", "gully id", "eip-1193", "eip-6963", "eip-5792", "passkey", "smart account", "wagmi", "viem", "react"],
+  "homepage": "https://gullyid.xyz/developers/wallet-sdk",
+  "publishConfig": { "access": "public", "provenance": false },
+  "scripts": {
+    "sync": "node scripts/sync-core.mjs",
+    "build": "node scripts/sync-core.mjs && tsup && node scripts/use-client.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": { "@wagmi/core": "^2.16.0 || ^3.0.0", "react": ">=18" },
+  "peerDependenciesMeta": { "@wagmi/core": { "optional": true }, "react": { "optional": true } },
+  "devDependencies": {
+    "@types/node": "22.19.5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@wagmi/core": "^2.22.1",
+    "jsdom": "^27",
+    "react": "^19",
+    "react-dom": "^19",
+    "tsup": "8.5.1",
+    "typescript": "5.9.3",
+    "viem": "^2.40.0",
+    "vitest": "4.0.8"
+  }
+}

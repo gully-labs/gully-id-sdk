@@ -1,0 +1,63 @@
+{
+  "name": "@gullylabs/id",
+  "version": "0.2.0",
+  "description": "Gully ID client for web apps and servers: sign-in options, passkey and email sign-in, the shared profile, connected apps, the wallet chip, recovery, and Sign in with Gully (OIDC + PKCE) helpers.",
+  "license": "MIT",
+  "author": "Gully Labs",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "gully id",
+    "gully labs",
+    "gully chain",
+    "passkey",
+    "webauthn",
+    "oidc",
+    "openid connect",
+    "pkce",
+    "sign in",
+    "smart account"
+  ],
+  "homepage": "https://gullyid.xyz/developers",
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.5",
+    "tsup": "8.5.1",
+    "typescript": "5.9.3",
+    "vitest": "4.0.8"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "sdk": { "version": "1.10.0", "url": "https://gullyid.xyz/sdk/v1.10.0.js", "integrity": "sha384-cpKM2MarEQTLqRDtK7jbAfuVttSX+CFIgH1t7EjLSszf6VMLYVsQSYq3n9RqBeym" },
+  "walletSdk": { "version": "1.2.0", "url": "https://gullyid.xyz/wallet-sdk/v1.2.0.js", "integrity": "sha384-3j+CDnZWyh8RcCwBdFlC6r+KDlUyrX8G8YvVolkGhUeKPiS+auUCebR+rlyP+BOU" }
+}
