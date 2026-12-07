@@ -113,7 +113,7 @@ The same sign-in as a drop-in element, and the Gully Wallet provider, are served
 <script src="https://gullyid.xyz/wallet-sdk/v1.2.0.js" integrity="sha384-3j+CDnZWyh8RcCwBdFlC6r+KDlUyrX8G8YvVolkGhUeKPiS+auUCebR+rlyP+BOU" crossorigin="anonymous"></script>
 ```
 
-Every version and its hash: https://gullyid.xyz/sdk/manifest.json and https://gullyid.xyz/wallet-sdk/manifest.json. The Wallet SDK is also on npm as `@gullylabs/wallet`.
+Every version and its hash: https://gullyid.xyz/sdk/manifest.json and https://gullyid.xyz/wallet-sdk/manifest.json. The Wallet SDK package `@gullylabs/wallet` is prepared for npm but not published yet.
 
 ## Errors
 
