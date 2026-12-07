@@ -8,6 +8,16 @@ Source of the Gully ID packages on npm. MIT.
 | [`@gullylabs/wallet`](wallet) | `wallet/` | Gully Wallet for web apps: an EIP-1193 provider with EIP-6963 discovery, React components, a wagmi connector and a RainbowKit entry. |
 | [`create-gully-app`](create-gully-app) | `create-gully-app/` | A Next.js or Vite starter with Gully Wallet sign-in, a send and a batched approve + swap. |
 
+## Quick start
+
+```sh
+npm i @gullylabs/id        # 0.1.0 on npm today
+```
+
+No build step: add the hosted SDK with its pinned URL and SRI hash from [gullyid.xyz/sdk/manifest.json](https://gullyid.xyz/sdk/manifest.json), then draw the sign-in entry with `GullyID.renderSignIn(element)`. Step by step: [Sign in with Gully](https://gullyid.xyz/developers/sign-in-with-gully?utm_source=github&utm_medium=readme&utm_campaign=gully-id-sdk).
+
+Try it: [gullyid.xyz](https://gullyid.xyz/login?utm_source=github&utm_medium=readme&utm_campaign=gully-id-sdk). Star the repo and follow [@Gully_Labs on X](https://x.com/Gully_Labs) for releases.
+
 Developer docs: https://gullyid.xyz/developers
 
 ## Build and test
