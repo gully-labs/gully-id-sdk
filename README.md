@@ -1,3 +1,32 @@
+<!-- gully-header:start (generated: gully-labs/.github brand/readme, do not edit by hand) -->
+<a href="https://gullyid.xyz">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/gully-id-sdk-dark-narrow.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/gully-id-sdk-light-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/gully-id-sdk-dark.svg">
+    <img alt="Gully ID: gully-id-sdk. Sign in with Gully, in a few lines. The typed Gully ID client, Gully Wallet for web apps and a starter app. MIT." src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/gully-id-sdk-light.svg" width="100%">
+  </picture>
+</a>
+
+<p align="center">
+  <a href="https://gullyid.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/site-dark.svg"><img alt="Website: gullyid.xyz" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/site-light.svg" height="40"></picture></a>
+  <a href="https://gullyid.xyz/developers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/docs-dark.svg"><img alt="Gully ID developer docs" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/docs-light.svg" height="40"></picture></a>
+  <a href="https://t.me/GullyIDBot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/bot-dark.svg"><img alt="Gully ID bot on Telegram" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/bot-light.svg" height="40"></picture></a>
+  <a href="https://github.com/gully-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/github-dark.svg"><img alt="Gully Labs on GitHub" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/github-light.svg" height="40"></picture></a>
+  <a href="https://www.npmjs.com/package/@gullylabs/id"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/npm-dark.svg"><img alt="@gullylabs/id on npm" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/id/npm-light.svg" height="40"></picture></a>
+</p>
+<p align="center">
+  <a href="https://www.npmjs.com/package/@gullylabs/id"><img alt="npm @gullylabs/id" src="https://img.shields.io/npm/v/%40gullylabs%2Fid?color=0096A0&label=npm%20%40gullylabs%2Fid"></a>
+  <a href="https://github.com/gully-labs/gully-id-sdk/blob/HEAD/LICENSE"><img alt="Licence" src="https://img.shields.io/github/license/gully-labs/gully-id-sdk?color=0096A0"></a>
+</p>
+
+**What it is:** The source of the Gully ID packages: `@gullylabs/id` (sign-in client), `@gullylabs/wallet` and `create-gully-app`. MIT.  
+**Install:** `npm i @gullylabs/id`  
+**First call:** `GullyID.renderSignIn(element)`: draws the sign-in entry ([guide](https://gullyid.xyz/developers/sign-in-with-gully))
+
+---
+<!-- gully-header:end -->
+
 # Gully ID SDKs
 
 Source of the Gully ID packages on npm. MIT.
